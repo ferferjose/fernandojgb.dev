@@ -199,7 +199,9 @@ nav>div a:hover{
 
 .themeDropdown {
     position: relative;
+    width: fit-content;
     min-width: 17rem;
+    max-width: 100%;
     color: var(--theme-select-color);
 }
 
@@ -378,7 +380,7 @@ nav>div a:hover{
         justify-content: space-between;
         align-items: center;
         padding: 1.5rem 2rem;
-        gap: 1rem;
+        gap: 0.8rem;
     }
 
     .navLinks {
@@ -386,7 +388,8 @@ nav>div a:hover{
         display: flex;
         flex-wrap: nowrap;
         overflow-x: auto;
-        gap: 2rem;
+        min-width: 0;
+        gap: 1.2rem;
         justify-content: flex-start;
         scrollbar-width: none;
     }
@@ -396,7 +399,7 @@ nav>div a:hover{
     }
 
     .navLinks a {
-        font-size: 1.4rem;
+        font-size: 1.25rem;
         white-space: nowrap;
     }
 
@@ -408,22 +411,47 @@ nav>div a:hover{
     }
 
     .themeDropdown {
-        min-width: 14.5rem;
+        min-width: 0;
     }
 
     .themeDropdownTrigger {
-        padding: 0.85rem 1rem;
-        font-size: 1.3rem;
+        width: 4.4rem;
+        height: 4.4rem;
+        justify-content: center;
+        gap: 0;
+        padding: 0;
+        font-size: 1.2rem;
+        border-radius: 1.4rem;
+    }
+
+    .themeDropdownValue {
+        justify-content: center;
+        gap: 0;
+    }
+
+    .themeDropdownCurrentText {
+        display: none;
+    }
+
+    .themeDropdownCurrentIcon {
+        width: 1.8rem;
+        height: 1.8rem;
+    }
+
+    .themeDropdownCaret {
+        display: none;
     }
 
     .themeDropdownMenu {
         top: calc(100% + 0.75rem);
+        right: -0.2rem;
+        min-width: 15rem;
         padding: 0.55rem;
     }
 
     .themeDropdownOption {
         padding: 0.85rem 0.9rem;
-        font-size: 1.25rem;
+        font-size: 1.2rem;
     }
 }
 .mainContainer{

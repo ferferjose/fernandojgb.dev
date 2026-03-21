@@ -31,10 +31,17 @@ function syncThemeDropdown(theme) {
         return;
     }
 
+    const activeLabel = THEME_LABELS[theme] || THEME_LABELS[DEFAULT_THEME];
+
     themeDropdown.dataset.currentTheme = theme;
 
     if (themeDropdownCurrentText) {
-        themeDropdownCurrentText.textContent = THEME_LABELS[theme] || THEME_LABELS[DEFAULT_THEME];
+        themeDropdownCurrentText.textContent = activeLabel;
+    }
+
+    if (themeDropdownTrigger) {
+        themeDropdownTrigger.setAttribute("aria-label", `Tema actual: ${activeLabel}`);
+        themeDropdownTrigger.setAttribute("title", `Tema: ${activeLabel}`);
     }
 
     themeDropdownOptions.forEach((option) => {
