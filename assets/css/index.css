@@ -20,12 +20,12 @@
 .avaliableToWork {
     position: relative;
     display: inline-block;
-    background: rgba(74, 20, 140, 0.15);
+    background: var(--surface-glass-bg);
     border-radius: 100px;
-    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: var(--surface-glass-shadow), var(--cta-shadow);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    border: 1px solid rgba(74, 20, 140, 0.44);
+    border: 1px solid var(--surface-glass-border);
     padding: 1rem 2rem;
     font-size: 1.5rem;
     font-weight: 600;
@@ -33,7 +33,7 @@
     margin-bottom: 1rem;
     overflow: hidden;
     text-decoration: none;
-    box-shadow: 0px 5px 5px #1a1a1a;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .avaliableToWork::before {
@@ -55,8 +55,8 @@
     z-index: 2;
 }
 .avaliableToWork:hover{
-    transition: .5s;
-    box-shadow: inset 0px 5px 5px #1a1a1a;
+    border-color: var(--btn-hover-border);
+    box-shadow: var(--surface-glass-shadow), inset 0px 5px 5px rgba(0, 0, 0, 0.35), var(--btn-hover-shadow);
     transform: scale(0.98);
 }
 
@@ -108,11 +108,11 @@ h3{
     align-items: center;
     justify-content: center;
     gap: 0.8rem;
-    background: rgba(74, 20, 140, 0.15);
-    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    background: var(--surface-glass-bg);
+    box-shadow: var(--surface-glass-shadow);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    border: 1px solid rgba(74, 20, 140, 0.44);
+    border: 1px solid var(--surface-glass-border);
     color: var(--text-color);
     padding: 1rem 2rem;
     border-radius: 12px;
@@ -128,20 +128,12 @@ h3{
     color: inherit;
 }
 
-[data-theme="dark"] .btn-icon:hover {
-    background-color: #1a1a1a;
-    color: #d4af37;
-    border-color: #d4af37;
+.btn-icon:hover {
+    background-color: var(--btn-hover-bg);
+    color: var(--btn-hover-color);
+    border-color: var(--btn-hover-border);
     transform: scale(1.03);
-    box-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
-}
-
-[data-theme="light"] .btn-icon:hover {
-    background-color: #f4e9ff;
-    color: #4A148C;
-    border-color: #4A148C;
-    transform: scale(1.03);
-    box-shadow: 0 0 12px rgba(74, 20, 140, 0.25);
+    box-shadow: var(--surface-glass-shadow), var(--btn-hover-shadow);
 }
 
 
@@ -469,7 +461,7 @@ h3{
 .copy-tooltip {
     position: absolute;
     top: -30px;
-    background: #4A148C;
+    background: var(--copy-tooltip-bg);
     color: white;
     padding: 0.75rem 1rem;
     border-radius: 8px;
@@ -477,6 +469,7 @@ h3{
     opacity: 0;
     pointer-events: none;
     transition: opacity 0.3s ease;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
 }
 
 .btn-icon {
@@ -524,14 +517,14 @@ h3{
     top: 5px;
     width: 1.2rem;
     height: 1.2rem;
-    background-color: #9B59B6;
+    background-color: var(--timeline-accent);
     border-radius: 50%;
 }
 
 .role {
     font-size: 1.8rem;
     font-weight: 700;
-    color: #9B59B6;
+    color: var(--timeline-accent);
 }
 
 .company {
@@ -556,7 +549,7 @@ h3{
 }
 
 .timeline-link {
-    color: #9B59B6;
+    color: var(--timeline-accent);
     font-weight: 700;
     text-decoration: none;
     display: inline-flex;
@@ -591,19 +584,9 @@ h3{
     left: -11px;
     top: 5px;
     z-index: 2;
-}
-
-[data-theme="dark"] .glass-dot {
-    background: #9B59B6;
-    box-shadow: 0 0 10px rgba(155, 89, 182, 0.6);
-    border: 2px solid #ffffff22;
-}
-
-[data-theme="light"] .glass-dot {
-    background: rgba(74, 20, 140, 0.15);
-    border-radius: 100px;
-    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    background: var(--timeline-glass-bg);
+    border: 1px solid var(--timeline-glass-border);
+    box-shadow: var(--timeline-glass-shadow);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    border: 1px solid rgba(74, 20, 140, 0.44);
 }

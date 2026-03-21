@@ -15,6 +15,30 @@
     --primary-color: #4A148C;
     --secondary-color: #D32F2F;
     --accent-color: #9E9E9E;
+    --surface-glass-bg: rgba(74, 20, 140, 0.15);
+    --surface-glass-border: rgba(74, 20, 140, 0.44);
+    --surface-glass-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    --cta-shadow: 0px 5px 5px #1a1a1a;
+    --nav-scrolled-bg: rgba(26, 26, 26, 0.6);
+    --nav-scrolled-border: rgba(255, 255, 255, 0.1);
+    --nav-scrolled-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    --btn-hover-bg: #1a1a1a;
+    --btn-hover-color: #d4af37;
+    --btn-hover-border: #d4af37;
+    --btn-hover-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
+    --copy-tooltip-bg: #4A148C;
+    --timeline-accent: #9B59B6;
+    --timeline-glass-bg: #9B59B6;
+    --timeline-glass-border: #ffffff22;
+    --timeline-glass-shadow: 0 0 10px rgba(155, 89, 182, 0.6);
+    --theme-select-bg: rgba(255, 255, 255, 0.04);
+    --theme-select-border: rgba(255, 255, 255, 0.14);
+    --theme-select-color: #F5F5F5;
+    --theme-select-focus: rgba(212, 175, 55, 0.28);
+    --theme-menu-bg: rgba(10, 10, 12, 0.92);
+    --theme-option-hover-bg: rgba(255, 255, 255, 0.08);
+    --theme-option-active-bg: rgba(212, 175, 55, 0.12);
+    --theme-option-active-border: rgba(212, 175, 55, 0.26);
 }
 
 [data-theme="light"] {
@@ -31,6 +55,70 @@
     --primary-color: #4A148C;
     --secondary-color: #D32F2F;
     --accent-color: #333333;
+    --surface-glass-bg: rgba(74, 20, 140, 0.12);
+    --surface-glass-border: rgba(74, 20, 140, 0.32);
+    --surface-glass-shadow: 0 4px 30px rgba(0, 0, 0, 0.08);
+    --cta-shadow: 0px 5px 5px rgba(0, 0, 0, 0.08);
+    --nav-scrolled-bg: rgba(255, 255, 255, 0.82);
+    --nav-scrolled-border: rgba(0, 0, 0, 0.05);
+    --nav-scrolled-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+    --btn-hover-bg: #f4e9ff;
+    --btn-hover-color: #4A148C;
+    --btn-hover-border: #4A148C;
+    --btn-hover-shadow: 0 0 12px rgba(74, 20, 140, 0.25);
+    --copy-tooltip-bg: #4A148C;
+    --timeline-accent: #4A148C;
+    --timeline-glass-bg: rgba(74, 20, 140, 0.15);
+    --timeline-glass-border: rgba(74, 20, 140, 0.44);
+    --timeline-glass-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    --theme-select-bg: rgba(255, 255, 255, 0.88);
+    --theme-select-border: rgba(74, 20, 140, 0.2);
+    --theme-select-color: #1A1A1A;
+    --theme-select-focus: rgba(74, 20, 140, 0.24);
+    --theme-menu-bg: rgba(255, 255, 255, 0.96);
+    --theme-option-hover-bg: rgba(74, 20, 140, 0.08);
+    --theme-option-active-bg: rgba(74, 20, 140, 0.12);
+    --theme-option-active-border: rgba(74, 20, 140, 0.22);
+}
+
+[data-theme="red-black"] {
+    --font-thin: 200;
+
+    --bg-color: #050505;
+    --bg-gradient: radial-gradient(
+        circle at 50% 20%,
+        #42000d 0%,
+        #160004 45%,
+        #050505 100%
+    );
+    --text-color: #fff1f3;
+    --primary-color: #9f001f;
+    --secondary-color: #ff3358;
+    --accent-color: #ff8a9c;
+    --surface-glass-bg: rgba(159, 0, 31, 0.16);
+    --surface-glass-border: rgba(255, 51, 88, 0.38);
+    --surface-glass-shadow: 0 4px 30px rgba(0, 0, 0, 0.35);
+    --cta-shadow: 0px 5px 5px #000000;
+    --nav-scrolled-bg: rgba(10, 0, 0, 0.82);
+    --nav-scrolled-border: rgba(255, 51, 88, 0.18);
+    --nav-scrolled-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+    --btn-hover-bg: #180103;
+    --btn-hover-color: #ff4d6d;
+    --btn-hover-border: #ff4d6d;
+    --btn-hover-shadow: 0 0 14px rgba(255, 51, 88, 0.35);
+    --copy-tooltip-bg: #7a0018;
+    --timeline-accent: #ff3358;
+    --timeline-glass-bg: rgba(255, 51, 88, 0.16);
+    --timeline-glass-border: rgba(255, 51, 88, 0.38);
+    --timeline-glass-shadow: 0 0 12px rgba(255, 51, 88, 0.45);
+    --theme-select-bg: rgba(255, 255, 255, 0.04);
+    --theme-select-border: rgba(255, 51, 88, 0.28);
+    --theme-select-color: #fff1f3;
+    --theme-select-focus: rgba(255, 51, 88, 0.35);
+    --theme-menu-bg: rgba(20, 2, 6, 0.94);
+    --theme-option-hover-bg: rgba(255, 255, 255, 0.06);
+    --theme-option-active-bg: rgba(255, 51, 88, 0.16);
+    --theme-option-active-border: rgba(255, 51, 88, 0.28);
 }
 
 /* RESET */
@@ -49,6 +137,7 @@ body {
     margin: 0;
     padding: 0 0 6rem 0;
     font-family: var(--font-main);
+    background-color: var(--bg-color);
     background: var(--bg-gradient);
     color: var(--text-color);
     transition:
@@ -67,61 +156,7 @@ button{
     border: none;
     color: var(--text-color);
 }
-/* THEME COLOR */
-.container {
-    --color: var(--text-color);
-    --size: 30px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    position: relative;
-    cursor: pointer;
-    font-size: var(--size);
-    user-select: none;
-    fill: var(--color);
-}
 
-.container .moon {
-    position: absolute;
-    animation: keyframes-fill .5s;
-}
-
-.container .sun {
-    position: absolute;
-    display: none;
-    animation: keyframes-fill .5s;
-}
-
-/* ------ On check event ------ */
-.container input:checked ~ .moon {
-    display: none;
-}
-
-.container input:checked ~ .sun {
-    display: block;
-}
-
-/* ------ Hide the default checkbox ------ */
-.container input {
-    position: absolute;
-    opacity: 0;
-    cursor: pointer;
-    height: 0;
-    width: 0;
-}
-
-/* ------ Animation ------ */
-@keyframes keyframes-fill {
-    0% {
-        transform: rotate(-360deg) scale(0);
-        opacity: 0;
-    }
-
-    75% {
-        transform: rotate(25deg);
-    }
-}
-/* --------------------- */
 nav {
     position: sticky;
     top: 0;
@@ -130,22 +165,19 @@ nav {
     font-size: 1.5rem;
     font-weight: 700;
     display: flex;
+    align-items: center;
     flex-direction: row;
+    gap: 2rem;
     transition: background-color 0.3s ease, backdrop-filter 0.3s ease, box-shadow 0.3s ease;
 }
 
 nav.scrolled {
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    background-color: rgba(26, 26, 26, 0.6);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: var(--nav-scrolled-bg);
+    box-shadow: var(--nav-scrolled-shadow);
+    border-bottom: 1px solid var(--nav-scrolled-border);
     border-radius: 0 0 16px 16px;
-}
-
-[data-theme="light"] nav.scrolled {
-    background-color: rgba(255, 255, 255, 0.8);
-    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
 }
 nav .navLinks{
     display: flex;
@@ -162,6 +194,184 @@ nav>div a:hover{
 .navActions{
     display: flex;
     align-items: center;
+    justify-content: flex-end;
+}
+
+.themeDropdown {
+    position: relative;
+    min-width: 17rem;
+    color: var(--theme-select-color);
+}
+
+.themeDropdownTrigger {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.2rem;
+    padding: 0.95rem 1.2rem;
+    border-radius: 999px;
+    border: 1px solid var(--theme-select-border);
+    background: var(--theme-select-bg);
+    color: var(--theme-select-color);
+    box-shadow: var(--surface-glass-shadow);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    font-family: inherit;
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.themeDropdownTrigger:hover {
+    border-color: color-mix(in srgb, var(--theme-select-color) 20%, var(--theme-select-border));
+    transform: translateY(-1px);
+}
+
+.themeDropdownTrigger:focus-visible,
+.themeDropdownOption:focus-visible {
+    outline: none;
+    box-shadow: var(--surface-glass-shadow), 0 0 0 3px var(--theme-select-focus);
+}
+
+.themeDropdownValue {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-width: 0;
+}
+
+.themeDropdownCurrentText {
+    white-space: nowrap;
+}
+
+.themeDropdownCurrentIcon,
+.themeDropdownOptionIcon {
+    width: 1.9rem;
+    height: 1.9rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.themeDropdownCurrentIcon {
+    position: relative;
+}
+
+.themeDropdownCurrentIcon .themeIcon {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.themeDropdown[data-current-theme="light"] .themeDropdownCurrentIcon .themeIcon-sun,
+.themeDropdown[data-current-theme="dark"] .themeDropdownCurrentIcon .themeIcon-moon,
+.themeDropdown[data-current-theme="red-black"] .themeDropdownCurrentIcon .themeIcon-fire {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.themeIcon {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.themeDropdownCaret {
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg) translateY(-1px);
+    transition: transform 0.2s ease;
+}
+
+.themeDropdown.is-open .themeDropdownCaret {
+    transform: rotate(-135deg) translate(-2px, -1px);
+}
+
+.themeDropdownMenu {
+    position: absolute;
+    top: calc(100% + 0.9rem);
+    right: 0;
+    min-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    padding: 0.7rem;
+    border-radius: 22px;
+    border: 1px solid var(--theme-select-border);
+    background: var(--theme-menu-bg);
+    box-shadow: 0 22px 45px rgba(0, 0, 0, 0.22);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    z-index: 1001;
+}
+
+.themeDropdownMenu[hidden] {
+    display: none;
+}
+
+.themeDropdownOption {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.95rem 1rem;
+    border-radius: 16px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--theme-select-color);
+    font-family: inherit;
+    font-size: 1.35rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, color 0.2s ease;
+}
+
+.themeDropdownOption:hover {
+    transform: translateX(2px);
+}
+
+.themeDropdownOption:hover,
+.themeDropdownOption:focus-visible {
+    background: var(--theme-option-hover-bg);
+}
+
+.themeDropdownOption.is-active {
+    background: var(--theme-option-active-bg);
+    border-color: var(--theme-option-active-border);
+}
+
+.themeDropdownOptionLabel {
+    white-space: nowrap;
+}
+
+.themeDropdownOptionMarker {
+    width: 0.8rem;
+    height: 0.8rem;
+    margin-left: auto;
+    border-radius: 999px;
+    background: currentColor;
+    opacity: 0;
+    transform: scale(0.6);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.themeDropdownOption.is-active .themeDropdownOptionMarker {
+    opacity: 0.85;
+    transform: scale(1);
 }
 @media (max-width: 576px) {
     nav {
@@ -195,6 +405,25 @@ nav>div a:hover{
         display: flex;
         align-items: center;
         justify-content: flex-end;
+    }
+
+    .themeDropdown {
+        min-width: 14.5rem;
+    }
+
+    .themeDropdownTrigger {
+        padding: 0.85rem 1rem;
+        font-size: 1.3rem;
+    }
+
+    .themeDropdownMenu {
+        top: calc(100% + 0.75rem);
+        padding: 0.55rem;
+    }
+
+    .themeDropdownOption {
+        padding: 0.85rem 0.9rem;
+        font-size: 1.25rem;
     }
 }
 .mainContainer{
@@ -242,8 +471,9 @@ p{
     visibility: hidden;
     opacity: 0;
     width: max-content;
-    background-color: #333;
-    color: #fff;
+    background-color: color-mix(in srgb, var(--bg-color) 82%, black);
+    color: var(--text-color);
+    border: 1px solid color-mix(in srgb, var(--text-color) 12%, transparent);
     font-size: 1.2rem;
     text-align: center;
     border-radius: 5px;
