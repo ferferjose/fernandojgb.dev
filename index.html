@@ -3,17 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <title>Fernando González · Desarrollador backend</title>
+    <meta name="description" content="Fernando González, desarrollador backend con PHP, Laravel y bases de datos. Actualmente en formación en Inteligencia Artificial y Big Data.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Fernando González · Desarrollador backend">
+    <meta property="og:description" content="Construyo sistemas backend estables y escalables con PHP/Laravel y bases de datos. En formación en IA y Big Data.">
+    <meta property="og:url" content="https://fernandojgb.dev/">
+    <meta property="og:image" content="https://fernandojgb.dev/assets/img/foto.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Fernando González · Desarrollador backend">
+    <meta name="twitter:description" content="Construyo sistemas backend estables y escalables con PHP/Laravel y bases de datos. En formación en IA y Big Data.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
     <link rel="stylesheet" href="assets/css/common.css">
     <link rel="stylesheet" href="assets/css/index.css">
     <link rel="shortcut icon" href="assets/img/icono.png" type="image/x-icon">
-    <title>Fernando JGB</title>
 </head>
 <body data-theme="dark">
     <nav class="pcNav">
+        <span class="nav-brand">fernando_gonzález</span>
         <div class="navLinks">
-            <a href="#aboutMe">Sobre mi</a>
-            <a href="#projects">Proyectos</a>
+            <a href="#systems">Sistemas</a>
+            <a href="#data-ai">Datos &amp; IA</a>
+            <a href="#stack">Stack</a>
+            <a href="#about">Sobre mí</a>
             <a href="#experience">Experiencia</a>
         </div>
         <div class="navActions">
@@ -80,328 +94,403 @@
                 </div>
             </div>
         </div>
-        
     </nav>
+
     <main class="mainContainer">
-        <section id="mainInfo">
-            <div class="myImage"></div>
-            <a href="https://www.linkedin.com/in/fernando-jos%C3%A9-gonz%C3%A1lez-bern%C3%A1ldez-701ba1237/" target="_blank" class="avaliableToWork">
-                Disponible para trabajar
-            </a>
-            <h1>Hola! Soy Fernando</h1>
-            <h2>Desarrollador Full Stack | Especialista en backend</h2>
-        </section>
-        <section id="aboutMe">
-            <h3><i class="fa-solid fa-user" style="margin-right: 0.6rem;"></i> Sobre mí</h3>
-            <div class="aboutMe-info-container">
-                <p>
-                    Soy Fernando González, desarrollador fullstack con especial pasión por el backend y las bases de datos. Me motiva entender cómo funciona todo por dentro y crear sistemas estables, escalables y bien pensados.
+        <header class="hero" id="top">
+            <div class="hero-intro">
+                <p class="hero-eyebrow">backend · sistemas · datos</p>
+                <h1>Fernando González</h1>
+                <p class="hero-lead">
+                    Construyo <strong>sistemas backend</strong> estables y escalables con PHP/Laravel y bases de datos.
                 </p>
-                <p>
-                    Soy entusiasta, con muchas ganas de aprender y mejorar cada día. Me gusta afrontar retos, adaptarme rápido y aportar tanto en lo técnico como en lo humano. Aspiro a ser de los mejores en lo que hago, y disfruto del camino para conseguirlo.
+                <p class="hero-sub">
+                    Actualmente me especializo en Inteligencia Artificial y Big Data. Diseño la lógica que sostiene
+                    una aplicación: APIs, servicios y persistencia de datos.
                 </p>
-                <p>
-                    Actualmente trabajo como desarrollador, donde sigo aprendiendo y perfeccionando mis habilidades cada día. Cada reto es una oportunidad para crecer y acercarme a mi meta de ser uno de los mejores en mi campo.
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#systems">Ver sistemas</a>
+                    <a class="btn" href="assets/cv/Fernando_Gonzalez_CV.pdf" download>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/></svg>
+                        Descargar CV
+                    </a>
+                </div>
+                <p class="availability">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    <a href="https://www.linkedin.com/in/fernando-jos%C3%A9-gonz%C3%A1lez-bern%C3%A1ldez-701ba1237/" target="_blank" rel="noopener">Disponible para trabajar</a>
                 </p>
             </div>
-            <div class="aboutMe-info-buttons">
-                <a class="btn-icon" id="copyEmailBtn">
-                    <i class="fa-regular fa-envelope"></i>
-                    ferferjose99@gmail.com
-                    <span class="copy-tooltip" id="copyTooltip">Copiado ✅</span>
-                </a>
 
-                <a href="https://www.linkedin.com/in/fernando-jos%C3%A9-gonz%C3%A1lez-bern%C3%A1ldez-701ba1237/" target="_blank" class="btn-icon">
-                    <i class="fa-brands fa-linkedin"></i>
-                    LinkedIn
-                </a>
-                <a href="https://github.com/ferferjose" target="_blank" class="btn-icon">
-                    <i class="fa-brands fa-github"></i>
-                    GitHub
-                </a>
-                <a class="btn-icon" href="assets/cv/Fernando_Gonzalez_CV.pdf" download>
-                    <i class="fa-solid fa-download"></i>
-                    Descargar curriculum
-                </a>
+            <figure class="arch-figure">
+                <svg class="arch-diagram" viewBox="0 0 200 120" role="img" aria-label="Diagrama ilustrativo de una arquitectura backend: cliente, API, servicio, base de datos y caché conectados por el flujo de datos.">
+                    <line class="arch-edge" data-from="cliente" data-to="api" style="--edge-order:0" x1="42" y1="60" x2="58" y2="60"></line>
+                    <line class="arch-edge" data-from="api" data-to="servicio" style="--edge-order:1" x1="94" y1="60" x2="110" y2="60"></line>
+                    <line class="arch-edge" data-from="servicio" data-to="datos" style="--edge-order:2" x1="146" y1="60" x2="162" y2="60"></line>
+                    <line class="arch-edge" data-from="servicio" data-to="cache" style="--edge-order:2" x1="128" y1="48" x2="128" y2="36"></line>
+
+                    <g class="arch-node" data-node="cliente" role="button" tabindex="0" aria-label="Nodo Cliente, navegador">
+                        <rect class="node-box" x="6" y="48" width="36" height="24" rx="3"></rect>
+                        <text class="node-label" x="24" y="59" text-anchor="middle">Cliente</text>
+                        <text class="node-tag" x="24" y="66" text-anchor="middle">navegador</text>
+                    </g>
+                    <g class="arch-node" data-node="api" role="button" tabindex="0" aria-label="Nodo API REST">
+                        <rect class="node-box" x="58" y="48" width="36" height="24" rx="3"></rect>
+                        <text class="node-label" x="76" y="59" text-anchor="middle">API</text>
+                        <text class="node-tag" x="76" y="66" text-anchor="middle">REST</text>
+                    </g>
+                    <g class="arch-node" data-node="servicio" role="button" tabindex="0" aria-label="Nodo Servicio, lógica de negocio">
+                        <rect class="node-box" x="110" y="48" width="36" height="24" rx="3"></rect>
+                        <text class="node-label" x="128" y="59" text-anchor="middle">Servicio</text>
+                        <text class="node-tag" x="128" y="66" text-anchor="middle">lógica</text>
+                    </g>
+                    <g class="arch-node" data-node="datos" role="button" tabindex="0" aria-label="Nodo Base de datos MySQL">
+                        <rect class="node-box" x="160" y="48" width="34" height="24" rx="3"></rect>
+                        <text class="node-label" x="177" y="59" text-anchor="middle">Datos</text>
+                        <text class="node-tag" x="177" y="66" text-anchor="middle">MySQL</text>
+                    </g>
+                    <g class="arch-node" data-node="cache" role="button" tabindex="0" aria-label="Nodo Caché, opcional">
+                        <rect class="node-box" x="110" y="12" width="36" height="24" rx="3"></rect>
+                        <text class="node-label" x="128" y="23" text-anchor="middle">Caché</text>
+                        <text class="node-tag" x="128" y="30" text-anchor="middle">opcional</text>
+                    </g>
+                </svg>
+                <figcaption class="arch-caption">Diagrama ilustrativo · pasa el ratón, el foco o toca un nodo para seguir el flujo</figcaption>
+            </figure>
+        </header>
+
+        <section id="systems">
+            <div class="section-head">
+                <span class="section-index">01</span>
+                <h3>Sistemas</h3>
+                <span class="section-note">esquemas ilustrativos</span>
+            </div>
+
+            <div class="systems-list">
+                <article class="system-card card">
+                    <div class="system-main">
+                        <h4>FC Klassic Cars</h4>
+                        <p class="system-role">Rol: diseño y desarrollo web · freelance</p>
+                        <ul class="stack-tags">
+                            <li>Laravel</li>
+                            <li>JavaScript</li>
+                            <li>Bootstrap</li>
+                        </ul>
+                        <dl>
+                            <div class="system-block">
+                                <dt>Problema</dt>
+                                <dd>Una colección privada de coches clásicos necesitaba una web que transmitiera exclusividad y funcionara bien en móvil y escritorio.</dd>
+                            </div>
+                            <div class="system-block">
+                                <dt>Arquitectura</dt>
+                                <dd>Sitio construido sobre Laravel con front en Bootstrap y JavaScript. Arquitectura interna detallada: pendiente de documentar.</dd>
+                            </div>
+                            <div class="system-block">
+                                <dt>Resultado</dt>
+                                <dd>Primer proyecto freelance, entregado y publicado. Métricas de uso: pendiente de aportar.</dd>
+                            </div>
+                        </dl>
+                        <div class="system-actions">
+                            <a class="btn" href="https://fcklassic.com/" target="_blank" rel="noopener">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg>
+                                Ver sitio
+                            </a>
+                            <span class="btn is-disabled" aria-disabled="true">Código privado</span>
+                        </div>
+                    </div>
+                    <aside class="system-aside">
+                        <figure class="mini-figure">
+                            <svg class="mini-diagram" viewBox="0 0 120 40" role="img" aria-label="Esquema ilustrativo: web, Laravel, base de datos">
+                                <line class="arch-edge is-lit" x1="30" y1="20" x2="44" y2="20"></line>
+                                <line class="arch-edge is-lit" x1="76" y1="20" x2="90" y2="20"></line>
+                                <rect class="node-box" x="2" y="10" width="28" height="20" rx="3"></rect>
+                                <text class="node-label" x="16" y="22" text-anchor="middle">Web</text>
+                                <rect class="node-box" x="44" y="10" width="32" height="20" rx="3"></rect>
+                                <text class="node-label" x="60" y="22" text-anchor="middle">Laravel</text>
+                                <rect class="node-box" x="90" y="10" width="28" height="20" rx="3"></rect>
+                                <text class="node-label" x="104" y="22" text-anchor="middle">DB</text>
+                            </svg>
+                            <figcaption class="mini-caption">Esquema ilustrativo, no la arquitectura real</figcaption>
+                        </figure>
+                    </aside>
+                </article>
+
+                <article class="system-card card">
+                    <div class="system-main">
+                        <h4>THB Hotels · Plataforma interna</h4>
+                        <p class="system-role">Rol: desarrollo backend y refactor</p>
+                        <ul class="stack-tags">
+                            <li>Laravel</li>
+                            <li>PHP</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <dl>
+                            <div class="system-block">
+                                <dt>Problema</dt>
+                                <dd>Una plataforma interna en producción que requiere nuevas funcionalidades, resolución de incidencias y código más mantenible.</dd>
+                            </div>
+                            <div class="system-block">
+                                <dt>Arquitectura</dt>
+                                <dd>Aplicación Laravel/PHP con módulos internos. Diagrama de arquitectura: no publicable (plataforma privada).</dd>
+                            </div>
+                            <div class="system-block">
+                                <dt>Resultado</dt>
+                                <dd>Trabajo continuo en la plataforma: nuevas funcionalidades y refactor. Métricas concretas: pendiente de aportar.</dd>
+                            </div>
+                        </dl>
+                        <div class="system-actions">
+                            <span class="btn is-disabled" aria-disabled="true">Sin demo pública</span>
+                            <span class="btn is-disabled" aria-disabled="true">Código privado</span>
+                        </div>
+                    </div>
+                    <aside class="system-aside">
+                        <figure class="mini-figure">
+                            <svg class="mini-diagram" viewBox="0 0 120 40" role="img" aria-label="Esquema ilustrativo: módulos, servicio, base de datos">
+                                <line class="arch-edge is-lit" x1="34" y1="20" x2="46" y2="20"></line>
+                                <line class="arch-edge is-lit" x1="74" y1="20" x2="86" y2="20"></line>
+                                <rect class="node-box" x="2" y="10" width="32" height="20" rx="3"></rect>
+                                <text class="node-label" x="18" y="22" text-anchor="middle">Módulos</text>
+                                <rect class="node-box" x="46" y="10" width="28" height="20" rx="3"></rect>
+                                <text class="node-label" x="60" y="22" text-anchor="middle">PHP</text>
+                                <rect class="node-box" x="86" y="10" width="32" height="20" rx="3"></rect>
+                                <text class="node-label" x="102" y="22" text-anchor="middle">Datos</text>
+                            </svg>
+                            <figcaption class="mini-caption">Esquema ilustrativo, no la arquitectura real</figcaption>
+                        </figure>
+                    </aside>
+                </article>
+
+                <article class="system-card card">
+                    <div class="system-main">
+                        <h4>Rivo</h4>
+                        <p class="system-role">Rol: lógica de negocio y experiencia de usuario · TFG en equipo</p>
+                        <ul class="stack-tags">
+                            <li>Laravel</li>
+                            <li>JavaScript</li>
+                            <li>Bootstrap</li>
+                        </ul>
+                        <dl>
+                            <div class="system-block">
+                                <dt>Problema</dt>
+                                <dd>Gestionar las finanzas personales en una aplicación clara, desarrollada como Trabajo de Fin de Grado.</dd>
+                            </div>
+                            <div class="system-block">
+                                <dt>Arquitectura</dt>
+                                <dd>Aplicación web Laravel desarrollada en equipo con metodología Scrum. Modelo de datos detallado: en el repositorio.</dd>
+                            </div>
+                            <div class="system-block">
+                                <dt>Resultado</dt>
+                                <dd>Proyecto entregado como TFG, con el código publicado. Métricas de uso: pendiente de aportar.</dd>
+                            </div>
+                        </dl>
+                        <div class="system-actions">
+                            <a class="btn" href="https://github.com/ferferjose/Rivo.git" target="_blank" rel="noopener">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49l-.01-1.7c-2.78.62-3.37-1.22-3.37-1.22-.46-1.18-1.11-1.5-1.11-1.5-.9-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9l-.01 2.82c0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+                                Código
+                            </a>
+                            <span class="btn is-disabled" aria-disabled="true">Sin demo pública</span>
+                        </div>
+                    </div>
+                    <aside class="system-aside">
+                        <figure class="mini-figure">
+                            <svg class="mini-diagram" viewBox="0 0 120 40" role="img" aria-label="Esquema ilustrativo: usuario, lógica, base de datos">
+                                <line class="arch-edge is-lit" x1="34" y1="20" x2="46" y2="20"></line>
+                                <line class="arch-edge is-lit" x1="78" y1="20" x2="90" y2="20"></line>
+                                <rect class="node-box" x="2" y="10" width="32" height="20" rx="3"></rect>
+                                <text class="node-label" x="18" y="22" text-anchor="middle">Usuario</text>
+                                <rect class="node-box" x="46" y="10" width="32" height="20" rx="3"></rect>
+                                <text class="node-label" x="62" y="22" text-anchor="middle">Lógica</text>
+                                <rect class="node-box" x="90" y="10" width="28" height="20" rx="3"></rect>
+                                <text class="node-label" x="104" y="22" text-anchor="middle">DB</text>
+                            </svg>
+                            <figcaption class="mini-caption">Esquema ilustrativo, no la arquitectura real</figcaption>
+                        </figure>
+                    </aside>
+                </article>
             </div>
         </section>
-        <section>
-            <h3><i class="fa-solid fa-microchip" style="margin-right: 0.6rem;"></i> Tecnologías</h3>
 
-            <article class="technology-info-container">
-                <h4>Frontend</h4>
-                <div class="technology-buttons">
-                    <button class="tech-button html">
-                        <img src="assets/img/html.png" alt="HTML5" />
-                        HTML5
-                    </button>
-                    <button class="tech-button css">
-                        <img src="assets/img/css3.png" alt="CSS3" />
-                        CSS
-                    </button>
-                    <button class="tech-button bootstrap">
-                        <img src="assets/img/bootstrap-5-logo-icon.png" alt="Bootstrap" />
-                        Bootstrap
-                    </button>
-                    <button class="tech-button js">
-                        <img src="assets/img/js.png" alt="JavaScript" />
-                        JavaScript
-                    </button>
-                </div>
-                <h4>Backend</h4>
-                <div class="technology-buttons">
-                    <button class="tech-button php">
-                        <img src="assets/img/php.png" alt="PHP" />
-                        PHP
-                    </button>
-                    <button class="tech-button laravel">
-                        <img src="assets/img/laravel.png" alt="Laravel" />
-                        Laravel
-                    </button>
-                    <button class="tech-button c-lang">
-                        <img src="assets/img/c.png" alt="Lenguaje C" />
-                        C
-                    </button>
-                    <button class="tech-button tailwind">
-                        <img src="assets/img/cSharp.png" alt="C Sharp logo" />
-                        C#
-                    </button>
-                    <button class="tech-button mysql">
-                        <img src="assets/img/mysql.png" alt="MySQL" />
-                        MySQL
-                    </button>
-                </div>
-                <h4>Otras</h4>
-                <div class="technology-buttons">
-                    <button class="tech-button vscode">
-                        <img src="assets/img/vsCode.png" alt="Visual Studio Code" />
-                        Visual Studio
-                    </button>
-                    <button class="tech-button eclipse">
-                        <img src="assets/img/eclipse.png" alt="Eclipse" />
-                        Eclipse
-                    </button>
-                    <button class="tech-button postman">
-                        <img src="assets/img/postman-icon.png" alt="Postman" />
-                        Postman
-                    </button>
-                    <button class="tech-button git">
-                        <i class="fa-brands fa-git-alt"></i>
-                        Git
-                    </button>
-                    <button class="tech-button wordpress">
-                        <i class="fa-brands fa-wordpress"></i>
-                        WordPress
-                    </button>
-                    <button class="tech-button figma">
-                        <i class="fa-brands fa-figma"></i>
-                        Figma
-                    </button>
-
-                    <button class="tech-button drawio">
-                        <img src="assets/img/drawio.png" alt="Draw.io" />
-                        Draw.io
-                    </button>
-                </div>
-                
-                <h4>Aprendiendo actualmente</h4>
-                <div class="technology-buttons">
-                    <button class="tech-button js">
-                        <img src="assets/img/Python.png" alt="Python logo" />
-                        Pyton
-                    </button>
-                </div>
-
-                <h4>Metodologías</h4>
-                <div class="technology-buttons">
-                    <button class="tech-button scrum">
-                        <i class="fa-solid fa-people-group"></i>
-                        Scrum
-                    </button>
-                    <button class="tech-button agile">
-                        <i class="fa-solid fa-forward-fast"></i>
-                        Agile
-                    </button>
-                    <button class="tech-button kanban">
-                        <i class="fa-solid fa-table-columns"></i>
-                        Kanban
-                    </button>
-                </div>
-            </article>
-        </section>
-        <section id="projects" class="project-container">
-            <h3><i class="fa-solid fa-screwdriver-wrench"></i> Proyectos</h3>
-            <article class="project-item">
-                <div class="project-image" id="project-fcklassic"></div>
-                <div class="project-info">
-                    <h4>FC Klassic Cars </h4>
-                    <div class="project-technologies">
-                        <button class="project-tech tech-button bootstrap">
-                            <img src="assets/img/bootstrap-5-logo-icon.png" alt="Bootstrap" />
-                            Bootstrap
-                        </button>
-                        <button class="project-tech tech-button js">
-                            <img src="assets/img/js.png" alt="JavaScript" />
-                            JavaScript
-                        </button>
-                        <button class="project-tech tech-button laravel">
-                            <img src="assets/img/laravel.png" alt="Laravel" />
-                            Laravel
-                        </button>
-                    </div>
-                    <p>
-                        FC Klassic Cars ha sido mi primer proyecto como freelance, desarrollado en paralelo a mis estudios y mis prácticas con THB Hotels. El objetivo del sitio era transmitir exclusividad y elegancia para una colección privada de coches clásicos. Me encargué del diseño, desarrollo web y optimización visual, buscando una experiencia fluida tanto en móvil como en escritorio.
-                    </p>
-                    <div class="project-actions">
-                        <a class="project-tech btn-icon" href="https://fcklassic.com/" target="_blank">
-                            <i class="fa-solid fa-eye"></i> Preview
-                        </a>
-                        <a class="project-tech btn-icon tooltip" target="_blank">
-                            <i class="fa-brands fa-github"></i> Code
-                            <span class="tooltip-text">Código privado</span>
-                        </a>
-                    </div>
-                </div>
-            </article>
-            <article class="project-item" itemscope itemtype="https://schema.org/SoftwareApplication">
-                <div class="project-image" id="project-thbhotels" aria-hidden="true"></div>
-
-                <div class="project-info">
-                <h4 itemprop="name">THB Hotels · Plataforma interna</h4>
-                <div class="project-technologies">
-                    <a class="project-tech tech-button laravel" href="#" aria-disabled="true" tabindex="-1">
-                    <img src="assets/img/laravel.png" alt="Laravel" loading="lazy">Laravel
-                    </a>
-                    <a class="project-tech tech-button js" href="#" aria-disabled="true" tabindex="-1">
-                    <img src="assets/img/js.png" alt="JavaScript" loading="lazy">JavaScript
-                    </a>
-                    <a class="project-tech tech-button bootstrap" href="#" aria-disabled="true" tabindex="-1">
-                    <img src="assets/img/bootstrap-5-logo-icon.png" alt="Bootstrap" loading="lazy">Bootstrap
-                    </a>
-                </div>
-
-                <p class="project-summary" itemprop="description">
-                    Desarrollo y mejora de la plataforma interna con <strong>Laravel</strong>, <strong>PHP</strong> y <strong>JavaScript</strong>. 
-                    Implemento nuevas funcionalidades, soluciono incidencias y refactorizo código para optimizar rendimiento y mantenibilidad. 
-                    También colaboro en la integración de módulos, automatización de tareas y mejora continua del flujo de trabajo interno.
+        <section id="data-ai">
+            <div class="section-head">
+                <span class="section-index">02</span>
+                <h3>Datos &amp; IA</h3>
+                <span class="section-note">formación en curso</span>
+            </div>
+            <div class="data-ai">
+                <p>
+                    En formación: modelos de IA, aprendizaje automático y procesamiento de grandes volúmenes de datos
+                    (Python, TensorFlow, Spark), dentro del Máster de Inteligencia Artificial y Big Data del IES Augustóbirga.
                 </p>
-
-                <div class="project-actions">
-                    <a class="project-tech btn-icon tooltip is-disabled" aria-disabled="true" tabindex="-1">
-                    <i class="fa-solid fa-eye"></i> Preview
-                    <span class="tooltip-text">Preview no disponible</span>
-                    </a>
-                    <a class="project-tech btn-icon tooltip is-disabled" aria-disabled="true" tabindex="-1">
-                    <i class="fa-brands fa-github"></i> Code
-                    <span class="tooltip-text">Código privado</span>
-                    </a>
+                <div class="data-pipeline" aria-hidden="true">
+                    <span class="stage">entrada</span>
+                    <span class="arrow">→</span>
+                    <span class="stage">modelo</span>
+                    <span class="arrow">→</span>
+                    <span class="stage">predicción</span>
+                    <span class="arrow">→</span>
+                    <span class="stage">uso</span>
                 </div>
-                </div>
-            </article>
-            <article class="project-item">
-                <div class="project-image" id="project-rivo"></div>
-                <div class="project-info">
-                    <h4>Rivo</h4>
-                    <div class="project-technologies">
-                        <button class="project-tech tech-button bootstrap">
-                            <img src="assets/img/bootstrap-5-logo-icon.png" alt="Bootstrap" />
-                            Bootstrap
-                        </button>
-                        <button class="project-tech tech-button js">
-                            <img src="assets/img/js.png" alt="JavaScript" />
-                            JavaScript
-                        </button>
-                        <button class="project-tech tech-button laravel">
-                            <img src="assets/img/laravel.png" alt="Laravel" />
-                            Laravel
-                        </button>
-                    </div>
-                    <p>
-                        Rivo es una aplicación web para la gestión financiera personal que desarrollé como Trabajo de Fin de Grado, basada en una idea que llevaba tiempo madurando. Me encargué del diseño, la lógica de negocio y la experiencia de usuario junto con mi equipo, aplicando metodología Scrum durante el proceso. Rivo refleja tanto mi crecimiento técnico como mi compromiso por crear soluciones con propósito.
-                    </p>
-                    <div class="project-actions">
-                        <a class="project-tech btn-icon tooltip">
-                            <i class="fa-solid fa-eye"></i> Preview
-                            <span class="tooltip-text">Preview no disponible</span>
-                        </a>
-                        <a class="project-tech btn-icon" href="https://github.com/ferferjose/Rivo.git" target="_blank">
-                            <i class="fa-brands fa-github"></i> Code
-                        </a>
-                    </div>
-                </div>
-            </article>
+                <p class="muted">
+                    Objetivo: aplicar IA en sistemas empresariales y financieros. Todavía no hay un proyecto de datos o IA
+                    en producción; esta sección refleja trayectoria de formación, no experiencia aplicada.
+                </p>
+            </div>
         </section>
+
+        <section id="stack">
+            <div class="section-head">
+                <span class="section-index">03</span>
+                <h3>Stack técnico</h3>
+            </div>
+            <div class="stack-grid">
+                <div class="stack-group">
+                    <h4>Backend &amp; datos</h4>
+                    <ul class="stack-items">
+                        <li><img src="assets/img/php.png" alt=""> PHP <span class="level solid">sólido</span></li>
+                        <li><img src="assets/img/laravel.png" alt=""> Laravel <span class="level solid">sólido</span></li>
+                        <li><img src="assets/img/mysql.png" alt=""> MySQL <span class="level solid">sólido</span></li>
+                        <li><img src="assets/img/cSharp.png" alt=""> C# <span class="level using">en uso</span></li>
+                        <li><img src="assets/img/c.png" alt=""> C <span class="level">aprendiendo</span></li>
+                    </ul>
+                </div>
+                <div class="stack-group">
+                    <h4>Frontend</h4>
+                    <ul class="stack-items">
+                        <li><img src="assets/img/html.png" alt=""> HTML5 <span class="level solid">sólido</span></li>
+                        <li><img src="assets/img/css3.png" alt=""> CSS3 <span class="level solid">sólido</span></li>
+                        <li><img src="assets/img/js.png" alt=""> JavaScript <span class="level using">en uso</span></li>
+                        <li><img src="assets/img/bootstrap-5-logo-icon.png" alt=""> Bootstrap <span class="level using">en uso</span></li>
+                    </ul>
+                </div>
+                <div class="stack-group">
+                    <h4>Herramientas &amp; métodos</h4>
+                    <ul class="stack-items">
+                        <li><img src="assets/img/vsCode.png" alt=""> VS Code <span class="level using">en uso</span></li>
+                        <li><img src="assets/img/postman-icon.png" alt=""> Postman <span class="level using">en uso</span></li>
+                        <li><img src="assets/img/drawio.png" alt=""> Draw.io <span class="level using">en uso</span></li>
+                        <li>Git <span class="level using">en uso</span></li>
+                        <li>Scrum · Kanban <span class="level using">en uso</span></li>
+                    </ul>
+                </div>
+                <div class="stack-group">
+                    <h4>Datos &amp; IA · formación</h4>
+                    <ul class="stack-items">
+                        <li><img src="assets/img/Python.png" alt=""> Python <span class="level">aprendiendo</span></li>
+                        <li>TensorFlow <span class="level">aprendiendo</span></li>
+                        <li>Spark <span class="level">aprendiendo</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="section-head">
+                <span class="section-index">04</span>
+                <h3>Sobre mí</h3>
+            </div>
+            <div class="about-grid">
+                <img class="about-photo" src="assets/img/foto.jpg" alt="Retrato de Fernando González">
+                <div class="about-text">
+                    <p>
+                        Soy Fernando González, desarrollador con especial pasión por el backend y las bases de datos.
+                        Me motiva entender cómo funciona todo por dentro y crear sistemas estables, escalables y bien pensados.
+                    </p>
+                    <p>
+                        Me gusta afrontar retos, adaptarme rápido y aportar tanto en lo técnico como en lo humano.
+                        Actualmente compagino el trabajo como desarrollador con la formación en IA y Big Data.
+                    </p>
+                    <div class="contact-actions">
+                        <button type="button" class="btn btn-copy" id="copyEmailBtn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                            ferferjose99@gmail.com
+                            <span class="copy-tooltip" id="copyTooltip" role="status">Copiado</span>
+                        </button>
+                        <a class="btn" href="https://www.linkedin.com/in/fernando-jos%C3%A9-gonz%C3%A1lez-bern%C3%A1ldez-701ba1237/" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.76-1.95 4.02 0 4.76 2.5 4.76 5.76V21h-4v-5.3c0-1.27-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21H9z"/></svg>
+                            LinkedIn
+                        </a>
+                        <a class="btn" href="https://github.com/ferferjose" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49l-.01-1.7c-2.78.62-3.37-1.22-3.37-1.22-.46-1.18-1.11-1.5-1.11-1.5-.9-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9l-.01 2.82c0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section id="experience">
-            <h3><i class="fa-solid fa-briefcase"></i> Experiencia</h3>
+            <div class="section-head">
+                <span class="section-index">05</span>
+                <h3>Experiencia</h3>
+            </div>
             <ol class="timeline-list">
                 <li class="timeline-entry">
                     <div class="timeline-info">
-                        <span class="dot glass-dot"></span>
-                        <h4 class="role">Master de especialización de Inteligencia artificial y Big Data</h4>
-                        <h5 class="company">IES Augustóbirga</h5>
+                        <h4 class="role">Máster en Inteligencia Artificial y Big Data</h4>
+                        <span class="company">IES Augustóbirga</span>
                         <time class="date">Octubre 2025 – Actualmente</time>
                     </div>
                     <div class="timeline-description">
-                        <p>Formación avanzada en <strong>modelos de IA</strong>, <strong>aprendizaje automático</strong> y 
-                            <strong>procesamiento de grandes volúmenes de datos</strong>, integrando herramientas como 
-                            Python, TensorFlow, Spark y entornos de análisis en la nube. 
-                            Enfocado en la aplicación práctica de IA en sistemas empresariales y financieros.
-                        </p>
+                        <p>Formación en <strong>modelos de IA</strong>, <strong>aprendizaje automático</strong> y
+                            <strong>procesamiento de grandes volúmenes de datos</strong>, con Python, TensorFlow, Spark
+                            y entornos de análisis en la nube. Enfoque en la aplicación de IA en sistemas empresariales y financieros.</p>
                     </div>
                 </li>
                 <li class="timeline-entry">
                     <div class="timeline-info">
-                        <span class="dot glass-dot"></span>
                         <h4 class="role">Desarrollador web</h4>
-                        <h5 class="company">THB Hotels</h5>
+                        <span class="company">THB Hotels</span>
                         <time class="date">Julio 2025 – Actualmente</time>
                     </div>
                     <div class="timeline-description">
-                        <p>Desarrollo y mantenimiento de aplicaciones web con Laravel y PHP, trabajando en la 
-                        implementación de nuevas funcionalidades, resolución de incidencias y mejora continua de sistemas internos.
-                    </p>
-
+                        <p>Desarrollo y mantenimiento de aplicaciones web con <strong>Laravel</strong> y <strong>PHP</strong>:
+                            nuevas funcionalidades, resolución de incidencias y mejora continua de sistemas internos.</p>
                     </div>
                 </li>
                 <li class="timeline-entry">
                     <div class="timeline-info">
-                        <span class="dot glass-dot"></span>
                         <h4 class="role">Graduado en desarrollo web</h4>
-                        <h5 class="company">Escuela Virgen de Guadalupe</h5>
+                        <span class="company">Escuela Virgen de Guadalupe</span>
                         <time class="date">Septiembre 2023 – Junio 2025</time>
                     </div>
                     <div class="timeline-description">
-                        <p>Durante dos años de formación especializada, desarrollé una base técnica sólida en desarrollo web. Participé en proyectos colaborativos aplicando metodologías ágiles, lo que fortaleció mi lógica de programación, la resolución de problemas y el trabajo en equipo.</p>
-
+                        <p>Base técnica sólida en desarrollo web y proyectos colaborativos con metodologías ágiles,
+                            que reforzaron mi lógica de programación, resolución de problemas y trabajo en equipo.</p>
                     </div>
                 </li>
                 <li class="timeline-entry">
                     <div class="timeline-info">
-                        <span class="dot glass-dot"></span>
                         <h4 class="role">Prácticas en empresa</h4>
-                        <h5 class="company">THB Hotels</h5>
+                        <span class="company">THB Hotels</span>
                         <time class="date">Enero 2025 – Junio 2025</time>
                     </div>
                     <div class="timeline-description">
-                        <p>Durante mis prácticas, asumí el rol de team leader y roté por diseño, frontend y backend. Esta experiencia real en el ámbito empresarial me permitió mejorar mis habilidades de liderazgo, coordinación y resolución de problemas técnicos en equipo.</p>
+                        <p>Como team leader roté por diseño, frontend y backend, mejorando liderazgo, coordinación y
+                            resolución de problemas técnicos en equipo.</p>
                     </div>
                 </li>
                 <li class="timeline-entry">
                     <div class="timeline-info">
-                        <span class="dot glass-dot"></span>
-                        <h4 class="role">Inicio de trabajos como Freelance</h4>
-                        <h5 class="company"></h5>
+                        <h4 class="role">Inicio como freelance</h4>
+                        <span class="company">Proyectos por encargo</span>
                         <time class="date">Diciembre 2024 – Actualmente</time>
                     </div>
                     <div class="timeline-description">
-                        <p>De forma ocasional desarrollo sitios web por encargo, como <a href="fcklassic.com" target="_blank" class="timeline-link">fcklassic.com</a>. Aunque disfruto estos proyectos freelance, actualmente los mantengo como actividad secundaria, ya que mi prioridad es seguir formándome y adquirir experiencia profesional en entornos empresariales.</p>
+                        <p>De forma ocasional desarrollo sitios web por encargo, como
+                            <a href="https://fcklassic.com/" target="_blank" rel="noopener" class="timeline-link">fcklassic.com</a>.
+                            Los mantengo como actividad secundaria; mi prioridad es formarme y crecer en entornos empresariales.</p>
                     </div>
                 </li>
             </ol>
         </section>
     </main>
+
+    <footer class="site-footer">
+        <div class="mainContainer">Fernando González · backend &amp; datos · 2025</div>
+    </footer>
+
     <script src="assets/js/common.js"></script>
     <script src="assets/js/themeSwtch.js"></script>
     <script src="assets/js/navScroll.js"></script>
+    <script src="assets/js/diagram.js"></script>
 </body>
 </html>
